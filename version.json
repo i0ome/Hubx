@@ -1,7 +1,7 @@
 {
-  "versionName": "2.1",
-  "versionCode": 6,
+  "versionName": "3.0",
+  "versionCode": 8,
   "apkUrl": "https://raw.githubusercontent.com/i0ome/HubX/main/HubX.apk.b64",
-  "sha256": "5ce05e99c098c435e2516c5e6eb756e2a659d34159330cf9f1906dd99fd84293",
-  "notes": "إصلاح الشاشة السوداء في PS1: عرض مباشر بلا شيدر ورسم في خيط المحاكاة، ولعبة الرعب House of Echoes صارت جاهزة داخل قسم PS1 بزر واحد دون BIOS."
+  "sha256": "8e5bfcaed2a50fd44d9f755dc08ea5de9268b5971781cbbc222d2f2bb28fea91",
+  "notes": "HubX صار «رئيس الدولة»: لعبة محاكاة رئيس دولة بخريطة عالمية وانترو واسم وصورة جديدين، اقتصاد وجيش ودبلوماسية وأبحاث وحروب، أوف لاين ضد AI وأون لاين غرف مواسم."
 }
