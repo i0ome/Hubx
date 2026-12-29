@@ -1,7 +1,7 @@
 {
-  "versionName": "5.0",
-  "versionCode": 20,
+  "versionName": "5.1",
+  "versionCode": 21,
   "apkUrl": "https://raw.githubusercontent.com/i0ome/HubX/main/HubX.apk.b64",
-  "sha256": "9495585d6bcb4a0da3e876738aef2c36a5bc99d3642a8b5ca45b94ae10f2e0ce",
-  "notes": "شركة أيمن للإنتاج 5.0: إصلاح انهيار بدء التشغيل في مكتب 3D مع بقاء المكتب وكل الأنظمة، عرض أخف وأسرع وبديل آمن عند فشل OpenGL بدل الانهيار."
+  "sha256": "ae49e9652d0cbb8e98c8c0515ddf9cc05ee8e060e1e42c3c5ca95f9d3e92b092",
+  "notes": "شركة أيمن للإنتاج 5.1: بدء آمن تمامًا، المكتب يفتح أولًا و3D يُفعَّل تدريجيًا، وإن انهار 3D يفتح التطبيق بوضع آمن بدل الانهيار."
 }
